@@ -42,7 +42,11 @@
                 <input type="text" id="num2">
             </div>
             <input type="button" value="Calcular suma" style="background-color: green;" onclick="calcularSuma()">
+<<<<<<< HEAD
 	    <input type="button" value="Calcular multiplicación" onclick="multiplicacion()">
+=======
+            <input type="button" value="Calcular división" onclick="division()">
+>>>>>>> cociente
 
         </form>
 
@@ -71,6 +75,7 @@ function calcularSuma() {
 </script>
 
 <script>
+<<<<<<< HEAD
 function multiplicacion() {
     var num1 = document.getElementById("num1").value;
     var num2 = document.getElementById("num2").value;
@@ -79,6 +84,21 @@ function multiplicacion() {
 }
 </script>
 
+=======
+function division() {
+    var num1 = document.getElementById("num1").value;
+    var num2 = document.getElementById("num2").value;
+    if (num2 != 0) {
+        var resultado = parseInt(num1) / parseInt(num2);
+        document.getElementById("resultado").innerHTML = "División: " + resultado;
+    } else {
+        document.getElementById("resultado").innerHTML = "Error: División por cero";
+    }
+}
+</script>
+
+
+>>>>>>> cociente
 </body>
 </html>
 
